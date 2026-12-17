@@ -5,8 +5,8 @@ export default function App() {
   //return <TaskList />;
    //creamos el contador con useState
     const [contador, setContador] = useState(0);
-    const valMax = 0;
-    const valMin = 10;
+    const valMax = 10;
+    const valMin = 0;
 
     //variable almacena arrow
     const manIncremento = () => {
